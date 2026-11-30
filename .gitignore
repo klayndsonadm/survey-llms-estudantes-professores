@@ -1,0 +1,4 @@
+dados_privados/
+resultados_recalculados/
+__pycache__/
+*.pyc
