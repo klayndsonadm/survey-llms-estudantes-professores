@@ -1,0 +1,20 @@
+item,enunciado_resumido,formato,vinculo
+Q1,Concordância com o TCLE e os critérios de participação,Escolha única,Elegibilidade
+Q2,Matrícula em graduação da área de Computação,Escolha única,Elegibilidade
+Q3,Uso anterior de LLMs em atividades de desenvolvimento,Escolha única,Elegibilidade
+Q4,Curso de graduação,Resposta curta,Perfil
+Q5,Semestre ou período atual,Resposta curta,Perfil
+Q6,Disciplinas de Engenharia de Software concluídas,Seleção múltipla,Perfil
+Q7,Famílias de LLMs utilizadas,Seleção múltipla,RQ1
+Q8,Frequência de uso nos últimos três meses,Escolha única,RQ1–RQ3
+Q9,Situações de estudo em que utiliza LLMs,Seleção múltipla,RQ2–RQ3
+Q10,Fases ou atividades de ES em que utiliza LLMs,Seleção múltipla,RQ2
+Q11,Tarefas realizadas com o auxílio de LLMs,Seleção múltipla,RQ2
+Q12,Frequência de verificação antes de usar uma resposta,Escolha única,RQ4
+Q13,Estratégias de verificação do conteúdo produzido,Seleção múltipla,RQ4
+Q14,Experiência com resposta plausível que apresentou erro,Escolha única,RQ3–RQ4
+Q15,Importância de 16 critérios de escolha de modelos ou ferramentas,Grade 1–5 e N/A,RQ5
+Q16,"Concordância com 28 afirmações sobre benefícios, aprendizagem, confiabilidade/verificação, privacidade e dependência/autonomia",Grade 1–5 e N/A,RQ3–RQ4; RQ6
+Q17,Mudanças percebidas na aprendizagem de ES,Aberta,RQ3; RQ6
+Q18,Benefícios no estudo e nas atividades de ES,Aberta,RQ3; RQ6
+Q19,"Dificuldades, limitações ou riscos para aprendizagem e atividades de ES",Aberta,RQ3; RQ6

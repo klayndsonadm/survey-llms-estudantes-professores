@@ -1,0 +1,18 @@
+digraph G {
+ graph [rankdir=TB, bgcolor="white", nodesep=0.22, ranksep=0.16, pad=0.06];
+ node [shape=box, fontname="Linux Libertine O", fontsize=14, margin="0.07,0.05", color=black, penwidth=0.7];
+ edge [color=black, penwidth=0.65, arrowsize=0.5];
+ A [label=<<B>Planejamento do estudo</B><BR/>Questões de pesquisa e instrumentos>,width=5.4];
+ B [label=<<B>Pré-teste do questionário</B><BR/>2 profissionais de ES<BR/>Questionários excluídos>,width=2.55];
+ C [label=<<B>Preparação do roteiro</B><BR/>Cinco temas<BR/>Questões abertas>,width=2.55];
+ D [label=<<B>Survey e triagem</B><BR/>67 envios do CSV<BR/>16 excluídos; 51 elegíveis>,width=2.55];
+ E [label=<<B>Registros docentes</B><BR/>3 professores (P1 a P3)<BR/>Respostas escritas individuais>,width=2.55];
+ F [label=<<B>Análise do survey</B><BR/>Descritiva dos itens fechados<BR/>Temática das respostas abertas>,width=2.55];
+ G [label=<<B>Análise temática</B><BR/>Codificação dos registros<BR/>Síntese por tema>,width=2.55];
+ H [label=<<B>Integração temática (RQ6)</B><BR/>Matriz conjunta das duas fontes<BR/>Convergências, divergências<BR/>e complementaridades>,width=5.4];
+ LS [shape=plaintext,label="Survey com estudantes",fontsize=12,height=0,margin=0];
+ RS [shape=plaintext,label="Etapa docente:\nroteiro de grupo focal",fontsize=12,height=0,margin=0];
+ {rank=same;LS;RS} {rank=same;B;C} {rank=same;D;E} {rank=same;F;G}
+ A -> LS [arrowhead=none];A -> RS [arrowhead=none];LS -> B;RS -> C;
+ B -> D;D -> F;C -> E;E -> G;F -> H;G -> H;
+}

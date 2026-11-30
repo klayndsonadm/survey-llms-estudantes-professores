@@ -1,0 +1,1421 @@
+{
+  "submissions": 67,
+  "eligible": 51,
+  "excluded": 16,
+  "models": {
+    "base": 51,
+    "counts": {
+      "GPT": 49,
+      "Gemini": 48,
+      "Claude": 36,
+      "DeepSeek": 16
+    }
+  },
+  "phases": {
+    "base": 44,
+    "counts": {
+      "requisitos": 27,
+      "implementação": 25,
+      "testes": 21,
+      "arquitetura": 15,
+      "documentação": 15
+    }
+  },
+  "tasks": {
+    "base": 50,
+    "counts": {
+      "Compreender": 43,
+      "realizar depuração": 33,
+      "Aprender": 30,
+      "Gerar código": 27
+    }
+  },
+  "verification": {
+    "base": 51,
+    "counts": {
+      "Leio e reviso": 42,
+      "Executo o código": 38,
+      "testes": 25,
+      "documentação oficial": 11,
+      "outro LLM": 22
+    }
+  },
+  "use_frequency": {
+    "Mais de uma vez por dia": 19,
+    "De duas a quatro vezes por semana": 16,
+    "Aproximadamente uma vez por dia": 10,
+    "Aproximadamente uma vez por semana": 4,
+    "De uma a três vezes por mês": 2
+  },
+  "verification_frequency": {
+    "Sempre": 25,
+    "Frequentemente": 17,
+    "Às vezes": 9
+  },
+  "error_experience": {
+    "Sim, algumas vezes": 31,
+    "Não": 3,
+    "Sim, várias vezes": 12,
+    "Não sei avaliar": 3,
+    "Sim, uma vez": 2
+  },
+  "q15": {
+    "Qualidade das respostas": {
+      "base": 51,
+      "high": 41,
+      "counts": {
+        "4": 12,
+        "5": 29,
+        "3": 6,
+        "1": 3,
+        "2": 1
+      },
+      "median": 5,
+      "na": 0,
+      "missing": 0
+    },
+    "Qualidade do código gerado": {
+      "base": 51,
+      "high": 34,
+      "counts": {
+        "3": 10,
+        "5": 25,
+        "2": 6,
+        "4": 9,
+        "1": 1
+      },
+      "median": 4,
+      "na": 0,
+      "missing": 0
+    },
+    "Facilidade de uso": {
+      "base": 49,
+      "high": 29,
+      "counts": {
+        "4": 9,
+        "5": 20,
+        "3": 11,
+        "2": 6,
+        "1": 3
+      },
+      "median": 4,
+      "na": 1,
+      "missing": 1
+    },
+    "Rapidez das respostas": {
+      "base": 48,
+      "high": 26,
+      "counts": {
+        "4": 9,
+        "5": 17,
+        "3": 14,
+        "2": 8
+      },
+      "median": 4.0,
+      "na": 1,
+      "missing": 2
+    },
+    "Disponibilidade gratuita": {
+      "base": 49,
+      "high": 34,
+      "counts": {
+        "2": 9,
+        "5": 25,
+        "3": 5,
+        "4": 9,
+        "1": 1
+      },
+      "median": 5,
+      "na": 2,
+      "missing": 0
+    },
+    "Preço de planos pagos": {
+      "base": 45,
+      "high": 27,
+      "counts": {
+        "4": 13,
+        "2": 8,
+        "5": 14,
+        "3": 4,
+        "1": 6
+      },
+      "median": 4,
+      "na": 5,
+      "missing": 1
+    },
+    "Familiaridade com a ferramenta": {
+      "base": 48,
+      "high": 24,
+      "counts": {
+        "5": 16,
+        "3": 15,
+        "1": 6,
+        "2": 3,
+        "4": 8
+      },
+      "median": 3.5,
+      "na": 2,
+      "missing": 1
+    },
+    "Capacidade de lidar com contextos maiores": {
+      "base": 49,
+      "high": 34,
+      "counts": {
+        "3": 9,
+        "5": 25,
+        "2": 4,
+        "4": 9,
+        "1": 2
+      },
+      "median": 5,
+      "na": 1,
+      "missing": 1
+    },
+    "Capacidade de explicar conceitos de Engenharia de Software": {
+      "base": 49,
+      "high": 36,
+      "counts": {
+        "5": 20,
+        "4": 16,
+        "2": 6,
+        "3": 6,
+        "1": 1
+      },
+      "median": 4,
+      "na": 1,
+      "missing": 1
+    },
+    "Capacidade de explicar código": {
+      "base": 50,
+      "high": 41,
+      "counts": {
+        "5": 30,
+        "4": 11,
+        "2": 3,
+        "3": 5,
+        "1": 1
+      },
+      "median": 5.0,
+      "na": 0,
+      "missing": 1
+    },
+    "Capacidade de gerar ou corrigir código": {
+      "base": 50,
+      "high": 41,
+      "counts": {
+        "4": 12,
+        "5": 29,
+        "2": 4,
+        "3": 4,
+        "1": 1
+      },
+      "median": 5.0,
+      "na": 0,
+      "missing": 1
+    },
+    "Integração com ferramentas de desenvolvimento": {
+      "base": 49,
+      "high": 34,
+      "counts": {
+        "5": 20,
+        "4": 14,
+        "3": 4,
+        "1": 5,
+        "2": 6
+      },
+      "median": 4,
+      "na": 2,
+      "missing": 0
+    },
+    "Privacidade e segurança": {
+      "base": 48,
+      "high": 35,
+      "counts": {
+        "3": 7,
+        "5": 29,
+        "1": 2,
+        "2": 4,
+        "4": 6
+      },
+      "median": 5.0,
+      "na": 2,
+      "missing": 1
+    },
+    "Confiança nas respostas": {
+      "base": 48,
+      "high": 37,
+      "counts": {
+        "2": 3,
+        "5": 31,
+        "3": 5,
+        "1": 3,
+        "4": 6
+      },
+      "median": 5.0,
+      "na": 1,
+      "missing": 2
+    },
+    "Recomendação de colegas ou professores": {
+      "base": 48,
+      "high": 29,
+      "counts": {
+        "4": 11,
+        "5": 18,
+        "3": 9,
+        "2": 4,
+        "1": 6
+      },
+      "median": 4.0,
+      "na": 1,
+      "missing": 2
+    },
+    "Facilidade de acesso": {
+      "base": 48,
+      "high": 34,
+      "counts": {
+        "4": 15,
+        "5": 19,
+        "2": 5,
+        "3": 6,
+        "1": 3
+      },
+      "median": 4.0,
+      "na": 2,
+      "missing": 1
+    }
+  },
+  "q16": {
+    "16.1": {
+      "base": 49,
+      "high": 39,
+      "counts": {
+        "4": 11,
+        "5": 28,
+        "3": 6,
+        "1": 2,
+        "2": 2
+      },
+      "median": 5,
+      "na": 1,
+      "missing": 1
+    },
+    "16.2": {
+      "base": 49,
+      "high": 41,
+      "counts": {
+        "4": 10,
+        "5": 31,
+        "3": 6,
+        "2": 1,
+        "1": 1
+      },
+      "median": 5,
+      "na": 1,
+      "missing": 1
+    },
+    "16.3": {
+      "base": 45,
+      "high": 35,
+      "counts": {
+        "5": 24,
+        "4": 11,
+        "3": 5,
+        "2": 3,
+        "1": 2
+      },
+      "median": 5,
+      "na": 4,
+      "missing": 2
+    },
+    "16.4": {
+      "base": 49,
+      "high": 38,
+      "counts": {
+        "5": 21,
+        "4": 17,
+        "3": 7,
+        "2": 4
+      },
+      "median": 4,
+      "na": 0,
+      "missing": 2
+    },
+    "16.5": {
+      "base": 49,
+      "high": 44,
+      "counts": {
+        "5": 29,
+        "4": 15,
+        "3": 2,
+        "2": 3
+      },
+      "median": 5,
+      "na": 0,
+      "missing": 2
+    },
+    "16.6": {
+      "base": 49,
+      "high": 38,
+      "counts": {
+        "4": 15,
+        "5": 23,
+        "3": 7,
+        "2": 2,
+        "1": 2
+      },
+      "median": 4,
+      "na": 1,
+      "missing": 1
+    },
+    "16.7": {
+      "base": 49,
+      "high": 38,
+      "counts": {
+        "4": 15,
+        "5": 23,
+        "3": 6,
+        "2": 5
+      },
+      "median": 4,
+      "na": 1,
+      "missing": 1
+    },
+    "16.8": {
+      "base": 48,
+      "high": 40,
+      "counts": {
+        "5": 21,
+        "4": 19,
+        "3": 5,
+        "1": 1,
+        "2": 2
+      },
+      "median": 4.0,
+      "na": 1,
+      "missing": 2
+    },
+    "16.9": {
+      "base": 48,
+      "high": 31,
+      "counts": {
+        "5": 16,
+        "4": 15,
+        "3": 12,
+        "2": 4,
+        "1": 1
+      },
+      "median": 4.0,
+      "na": 1,
+      "missing": 2
+    },
+    "16.10": {
+      "base": 50,
+      "high": 37,
+      "counts": {
+        "4": 23,
+        "5": 14,
+        "3": 8,
+        "2": 4,
+        "1": 1
+      },
+      "median": 4.0,
+      "na": 0,
+      "missing": 1
+    },
+    "16.11": {
+      "base": 48,
+      "high": 39,
+      "counts": {
+        "5": 27,
+        "3": 8,
+        "4": 12,
+        "2": 1
+      },
+      "median": 5.0,
+      "na": 2,
+      "missing": 1
+    },
+    "16.12": {
+      "base": 50,
+      "high": 39,
+      "counts": {
+        "5": 19,
+        "4": 20,
+        "3": 9,
+        "1": 1,
+        "2": 1
+      },
+      "median": 4.0,
+      "na": 0,
+      "missing": 1
+    },
+    "16.13": {
+      "base": 49,
+      "high": 40,
+      "counts": {
+        "5": 26,
+        "4": 14,
+        "2": 2,
+        "1": 2,
+        "3": 5
+      },
+      "median": 5,
+      "na": 1,
+      "missing": 1
+    },
+    "16.14": {
+      "base": 48,
+      "high": 30,
+      "counts": {
+        "5": 17,
+        "3": 13,
+        "4": 13,
+        "2": 5
+      },
+      "median": 4.0,
+      "na": 1,
+      "missing": 2
+    },
+    "16.15": {
+      "base": 48,
+      "high": 34,
+      "counts": {
+        "4": 21,
+        "3": 9,
+        "5": 13,
+        "2": 5
+      },
+      "median": 4.0,
+      "na": 1,
+      "missing": 2
+    },
+    "16.16": {
+      "base": 49,
+      "high": 41,
+      "counts": {
+        "5": 32,
+        "4": 9,
+        "3": 5,
+        "1": 2,
+        "2": 1
+      },
+      "median": 5,
+      "na": 0,
+      "missing": 2
+    },
+    "16.17": {
+      "base": 49,
+      "high": 40,
+      "counts": {
+        "5": 22,
+        "3": 8,
+        "4": 18,
+        "2": 1
+      },
+      "median": 4,
+      "na": 0,
+      "missing": 2
+    },
+    "16.18": {
+      "base": 48,
+      "high": 40,
+      "counts": {
+        "5": 25,
+        "4": 15,
+        "3": 6,
+        "2": 1,
+        "1": 1
+      },
+      "median": 5.0,
+      "na": 1,
+      "missing": 2
+    },
+    "16.19": {
+      "base": 50,
+      "high": 41,
+      "counts": {
+        "5": 33,
+        "3": 4,
+        "4": 8,
+        "2": 4,
+        "1": 1
+      },
+      "median": 5.0,
+      "na": 0,
+      "missing": 1
+    },
+    "16.20": {
+      "base": 49,
+      "high": 38,
+      "counts": {
+        "5": 29,
+        "3": 7,
+        "4": 9,
+        "1": 1,
+        "2": 3
+      },
+      "median": 5,
+      "na": 1,
+      "missing": 1
+    },
+    "16.21": {
+      "base": 49,
+      "high": 42,
+      "counts": {
+        "5": 29,
+        "4": 13,
+        "3": 5,
+        "2": 1,
+        "1": 1
+      },
+      "median": 5,
+      "na": 1,
+      "missing": 1
+    },
+    "16.22": {
+      "base": 49,
+      "high": 37,
+      "counts": {
+        "5": 25,
+        "4": 12,
+        "2": 3,
+        "3": 9
+      },
+      "median": 5,
+      "na": 1,
+      "missing": 1
+    },
+    "16.23": {
+      "base": 47,
+      "high": 41,
+      "counts": {
+        "5": 31,
+        "4": 10,
+        "2": 1,
+        "1": 1,
+        "3": 4
+      },
+      "median": 5,
+      "na": 3,
+      "missing": 1
+    },
+    "16.24": {
+      "base": 49,
+      "high": 33,
+      "counts": {
+        "3": 10,
+        "5": 17,
+        "2": 4,
+        "4": 16,
+        "1": 2
+      },
+      "median": 4,
+      "na": 0,
+      "missing": 2
+    },
+    "16.25": {
+      "base": 49,
+      "high": 29,
+      "counts": {
+        "1": 2,
+        "5": 13,
+        "3": 12,
+        "4": 16,
+        "2": 6
+      },
+      "median": 4,
+      "na": 0,
+      "missing": 2
+    },
+    "16.26": {
+      "base": 47,
+      "high": 25,
+      "counts": {
+        "1": 4,
+        "5": 11,
+        "2": 6,
+        "3": 12,
+        "4": 14
+      },
+      "median": 4,
+      "na": 2,
+      "missing": 2
+    },
+    "16.27": {
+      "base": 49,
+      "high": 31,
+      "counts": {
+        "2": 9,
+        "5": 11,
+        "4": 20,
+        "3": 8,
+        "1": 1
+      },
+      "median": 4,
+      "na": 0,
+      "missing": 2
+    },
+    "16.28": {
+      "base": 46,
+      "high": 21,
+      "counts": {
+        "1": 4,
+        "3": 13,
+        "2": 8,
+        "4": 16,
+        "5": 5
+      },
+      "median": 3.0,
+      "na": 3,
+      "missing": 2
+    }
+  },
+  "open_bases": {
+    "17": 41,
+    "18": 40,
+    "19": 40
+  },
+  "lexical": {
+    "17": {
+      "texts": 41,
+      "occurrences": [
+        [
+          "facil",
+          6
+        ],
+        [
+          "consigo",
+          5
+        ],
+        [
+          "compreender",
+          5
+        ],
+        [
+          "melhor",
+          5
+        ],
+        [
+          "conteudo",
+          5
+        ],
+        [
+          "tempo",
+          4
+        ],
+        [
+          "compreensao",
+          4
+        ],
+        [
+          "conteudos",
+          4
+        ],
+        [
+          "tornou",
+          4
+        ],
+        [
+          "facilitou",
+          3
+        ],
+        [
+          "duvida",
+          3
+        ],
+        [
+          "ajudam",
+          3
+        ],
+        [
+          "ficou",
+          3
+        ],
+        [
+          "pratico",
+          3
+        ],
+        [
+          "facilidade",
+          3
+        ],
+        [
+          "conceito",
+          3
+        ],
+        [
+          "rapido",
+          3
+        ],
+        [
+          "mudou",
+          2
+        ],
+        [
+          "antes",
+          2
+        ],
+        [
+          "tbm",
+          2
+        ],
+        [
+          "porem",
+          2
+        ],
+        [
+          "processo",
+          2
+        ],
+        [
+          "tirar",
+          2
+        ],
+        [
+          "erro",
+          2
+        ],
+        [
+          "mesmo",
+          2
+        ],
+        [
+          "documentacao",
+          2
+        ],
+        [
+          "maior",
+          2
+        ],
+        [
+          "depois",
+          2
+        ],
+        [
+          "percebi",
+          2
+        ],
+        [
+          "consegui",
+          2
+        ]
+      ],
+      "response_presence": [
+        [
+          "facil",
+          6
+        ],
+        [
+          "compreender",
+          5
+        ],
+        [
+          "consigo",
+          5
+        ],
+        [
+          "melhor",
+          5
+        ],
+        [
+          "conteudo",
+          5
+        ],
+        [
+          "tempo",
+          4
+        ],
+        [
+          "compreensao",
+          4
+        ],
+        [
+          "conteudos",
+          4
+        ],
+        [
+          "tornou",
+          4
+        ],
+        [
+          "facilitou",
+          3
+        ],
+        [
+          "duvida",
+          3
+        ],
+        [
+          "ajudam",
+          3
+        ],
+        [
+          "ficou",
+          3
+        ],
+        [
+          "pratico",
+          3
+        ],
+        [
+          "facilidade",
+          3
+        ],
+        [
+          "rapido",
+          3
+        ],
+        [
+          "antes",
+          2
+        ],
+        [
+          "mudou",
+          2
+        ],
+        [
+          "porem",
+          2
+        ],
+        [
+          "processo",
+          2
+        ],
+        [
+          "tirar",
+          2
+        ],
+        [
+          "erro",
+          2
+        ],
+        [
+          "documentacao",
+          2
+        ],
+        [
+          "mesmo",
+          2
+        ],
+        [
+          "depois",
+          2
+        ],
+        [
+          "maior",
+          2
+        ],
+        [
+          "percebi",
+          2
+        ],
+        [
+          "conceito",
+          2
+        ],
+        [
+          "consegui",
+          2
+        ],
+        [
+          "codigo",
+          2
+        ]
+      ]
+    },
+    "18": {
+      "texts": 40,
+      "occurrences": [
+        [
+          "tempo",
+          11
+        ],
+        [
+          "codigo",
+          6
+        ],
+        [
+          "conteudo",
+          5
+        ],
+        [
+          "praticidade",
+          4
+        ],
+        [
+          "forma",
+          3
+        ],
+        [
+          "facil",
+          3
+        ],
+        [
+          "agilidade",
+          3
+        ],
+        [
+          "facilidade",
+          3
+        ],
+        [
+          "posso",
+          3
+        ],
+        [
+          "produtividade",
+          2
+        ],
+        [
+          "conhecimento",
+          2
+        ],
+        [
+          "ajuda",
+          2
+        ],
+        [
+          "exemplo",
+          2
+        ],
+        [
+          "consegue",
+          2
+        ],
+        [
+          "erro",
+          2
+        ],
+        [
+          "compreender",
+          2
+        ],
+        [
+          "aprendizado",
+          2
+        ],
+        [
+          "questoes",
+          2
+        ],
+        [
+          "possivel",
+          2
+        ],
+        [
+          "varios",
+          2
+        ],
+        [
+          "conseguir",
+          2
+        ],
+        [
+          "entendimento",
+          2
+        ],
+        [
+          "melhorou",
+          2
+        ],
+        [
+          "bastante",
+          2
+        ],
+        [
+          "conta",
+          2
+        ],
+        [
+          "deveria",
+          2
+        ],
+        [
+          "eficacia",
+          2
+        ],
+        [
+          "melhor",
+          2
+        ],
+        [
+          "rapidez",
+          2
+        ],
+        [
+          "horas",
+          2
+        ]
+      ],
+      "response_presence": [
+        [
+          "tempo",
+          10
+        ],
+        [
+          "codigo",
+          5
+        ],
+        [
+          "conteudo",
+          5
+        ],
+        [
+          "praticidade",
+          4
+        ],
+        [
+          "forma",
+          3
+        ],
+        [
+          "facil",
+          3
+        ],
+        [
+          "agilidade",
+          3
+        ],
+        [
+          "facilidade",
+          3
+        ],
+        [
+          "posso",
+          3
+        ],
+        [
+          "produtividade",
+          2
+        ],
+        [
+          "conhecimento",
+          2
+        ],
+        [
+          "ajuda",
+          2
+        ],
+        [
+          "consegue",
+          2
+        ],
+        [
+          "exemplo",
+          2
+        ],
+        [
+          "compreender",
+          2
+        ],
+        [
+          "aprendizado",
+          2
+        ],
+        [
+          "questoes",
+          2
+        ],
+        [
+          "possivel",
+          2
+        ],
+        [
+          "varios",
+          2
+        ],
+        [
+          "conseguir",
+          2
+        ],
+        [
+          "entendimento",
+          2
+        ],
+        [
+          "bastante",
+          2
+        ],
+        [
+          "conta",
+          2
+        ],
+        [
+          "melhorou",
+          2
+        ],
+        [
+          "eficacia",
+          2
+        ],
+        [
+          "melhor",
+          2
+        ],
+        [
+          "rapidez",
+          2
+        ],
+        [
+          "correta",
+          1
+        ],
+        [
+          "usada",
+          1
+        ],
+        [
+          "alcance",
+          1
+        ]
+      ]
+    },
+    "19": {
+      "texts": 40,
+      "occurrences": [
+        [
+          "dependencia",
+          11
+        ],
+        [
+          "codigo",
+          9
+        ],
+        [
+          "resposta",
+          5
+        ],
+        [
+          "pode",
+          5
+        ],
+        [
+          "confiar",
+          4
+        ],
+        [
+          "erro",
+          4
+        ],
+        [
+          "risco",
+          4
+        ],
+        [
+          "falta",
+          4
+        ],
+        [
+          "dificuldade",
+          4
+        ],
+        [
+          "vezes",
+          4
+        ],
+        [
+          "problema",
+          3
+        ],
+        [
+          "disso",
+          3
+        ],
+        [
+          "informacoes",
+          3
+        ],
+        [
+          "sempre",
+          3
+        ],
+        [
+          "algo",
+          3
+        ],
+        [
+          "seguranca",
+          3
+        ],
+        [
+          "tentar",
+          3
+        ],
+        [
+          "estao",
+          3
+        ],
+        [
+          "coisas",
+          3
+        ],
+        [
+          "algumas",
+          2
+        ],
+        [
+          "forma",
+          2
+        ],
+        [
+          "perder",
+          2
+        ],
+        [
+          "aprendizado",
+          2
+        ],
+        [
+          "certo",
+          2
+        ],
+        [
+          "dar",
+          2
+        ],
+        [
+          "resolver",
+          2
+        ],
+        [
+          "deve",
+          2
+        ],
+        [
+          "nem",
+          2
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "constante",
+          2
+        ]
+      ],
+      "response_presence": [
+        [
+          "dependencia",
+          11
+        ],
+        [
+          "codigo",
+          5
+        ],
+        [
+          "resposta",
+          5
+        ],
+        [
+          "pode",
+          5
+        ],
+        [
+          "erro",
+          4
+        ],
+        [
+          "risco",
+          4
+        ],
+        [
+          "falta",
+          4
+        ],
+        [
+          "vezes",
+          4
+        ],
+        [
+          "problema",
+          3
+        ],
+        [
+          "confiar",
+          3
+        ],
+        [
+          "disso",
+          3
+        ],
+        [
+          "algo",
+          3
+        ],
+        [
+          "informacoes",
+          3
+        ],
+        [
+          "sempre",
+          3
+        ],
+        [
+          "seguranca",
+          3
+        ],
+        [
+          "dificuldade",
+          3
+        ],
+        [
+          "tentar",
+          3
+        ],
+        [
+          "coisas",
+          3
+        ],
+        [
+          "algumas",
+          2
+        ],
+        [
+          "forma",
+          2
+        ],
+        [
+          "aprendizado",
+          2
+        ],
+        [
+          "perder",
+          2
+        ],
+        [
+          "certo",
+          2
+        ],
+        [
+          "dar",
+          2
+        ],
+        [
+          "resolver",
+          2
+        ],
+        [
+          "deve",
+          2
+        ],
+        [
+          "nem",
+          2
+        ],
+        [
+          "pra",
+          2
+        ],
+        [
+          "constante",
+          2
+        ],
+        [
+          "conta",
+          2
+        ]
+      ]
+    }
+  }
+}
