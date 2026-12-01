@@ -2,9 +2,9 @@
 
 Este pacote reúne os instrumentos e os resultados agregados associados ao artigo **Uso de LLMs e Atividades no Desenvolvimento de Software: Um Survey Exploratório com Estudantes e Professores de Computação**.
 
-O repositório ainda precisa ser criado. O endereço abaixo é um modelo editorial, e não uma página já publicada:
+Endereço do repositório abaixo já publicado:
 
-`https://github.com/SEU-USUARIO/survey-llms-estudantes-professores`
+`https://github.com/klayndsonadm/survey-llms-estudantes-professores`
 
 ## Conteúdo
 
